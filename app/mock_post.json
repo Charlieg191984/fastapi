@@ -1,0 +1,17 @@
+[
+  { "id": 1, "title": "Understanding JavaScript Closures", "content": "Closures allow functions to access variables from an outer scope..." },
+  { "id": 2, "title": "Top 10 CSS Frameworks in 2026", "content": "A detailed look at modern CSS frameworks for faster UI development..." },
+  { "id": 3, "title": "Getting Started with React Hooks", "content": "How to use useState and useEffect to manage component state..." },
+  { "id": 4, "title": "Introduction to Database Normalization", "content": "Steps to organize data to reduce redundancy and improve integrity..." },
+  { "id": 5, "title": "The Future of Artificial Intelligence", "content": "Exploring generative AI trends and their impact on automation..." },
+  { "id": 6, "title": "Mastering Python Generators", "content": "How to use yield to create memory-efficient iterators..." },
+  { "id": 7, "title": "UI/UX Design Principles for Mobile", "content": "Best practices for creating intuitive, responsive mobile interfaces..." },
+  { "id": 8, "title": "API Security Best Practices", "content": "How to secure REST APIs using JWT, OAuth, and rate limiting..." },
+  { "id": 9, "title": "DevOps Practices for Startups", "content": "Streamlining development pipelines with CI/CD tools..." },
+  { "id": 10, "title": "The Basics of Docker Containers", "content": "Containerizing applications for consistent deployment environments..." },
+  { "id": 11, "title": "State Management with Redux Toolkit", "content": "Simplifying complex state logic in large React applications..." },
+  { "id": 12, "title": "Understanding Kubernetes Architecture", "content": "A high-level overview of nodes, clusters, and pods..." },
+  { "id": 13, "title": "The Art of Writing Clean Code", "content": "Tips for improving readability and maintainability in software..." },
+  { "id": 14, "title": "Introduction to GraphQL", "content": "Querying data efficiently with a flexible API language..." },
+  { "id": 15, "title": "Best Practices for SQL Indexing", "content": "Improving database query performance using proper indexing..." }
+]
